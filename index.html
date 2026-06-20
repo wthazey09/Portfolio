@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Erl Christian Trangia | Portfolio</title>
+    <meta name="description" content="Portfolio of Erl Christian Trangia, an analytical and detail-oriented IT Professional with experience in programming, project management, IT operations, and database management.">
+    <!-- FontAwesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Glow Backdrops -->
+    <div class="glow-container">
+        <div class="bg-glow-1"></div>
+        <div class="bg-glow-2"></div>
+    </div>
+
+    <!-- Navigation Header -->
+    <header id="header">
+        <div class="nav-container">
+            <a href="#home" class="logo">
+                <span>Erl</span>Christian.
+            </a>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#contact" class="nav-btn">Get In Touch</a></li>
+            </ul>
+            <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-content reveal">
+                <div class="hero-badge">
+                    <span class="hero-badge-dot"></span>
+                    <span class="hero-badge-text">Available for Opportunities</span>
+                </div>
+                <h1 class="hero-title">
+                    Hi, I'm <span class="accent-text-glow">Erl Christian</span>
+                </h1>
+                <p class="hero-subtitle">
+                    An analytical and detail-oriented IT Professional specializing in database management, software development, IT operations, and strategic project management.
+                </p>
+                <div class="hero-cta">
+                    <a href="#projects" class="btn btn-primary">View Projects</a>
+                    <a href="#contact" class="btn btn-secondary">Let's Talk</a>
+                </div>
+            </div>
+            <div class="hero-visual reveal">
+                <div class="avatar-container">
+                    <div class="avatar-overlay">
+                        <div class="avatar-initials">ECT</div>
+                        <p class="accent-text-glow">IT Specialist</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about">
+            <div class="section-header reveal">
+                <span class="section-subtitle">Introduction</span>
+                <h2 class="section-title">About Me</h2>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-info glass-card reveal">
+                    <h3>Career Summary</h3>
+                    <div class="about-text">
+                        <p>
+                            I am an IT Professional with hands-on experience in programming, project management, and data analysis. I possess a proven history of strong analytical thinking and problem-solving abilities, enabling me to transform complex system requirements into actionable, efficient outcomes.
+                        </p>
+                        <p>
+                            Adept at managing database tracking logic, troubleshooting technical issues, and drafting detailed progress reports, I am eager to leverage my technical skills in dashboard support, database management, data evaluation, and AI-driven initiatives.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="about-contact glass-card reveal">
+                    <h3>Contact Details</h3>
+                    <div class="about-meta">
+                        <div class="meta-item">
+                            <div class="meta-icon"><i class="fa-solid fa-envelope"></i></div>
+                            <div class="meta-content">
+                                <h4>Email</h4>
+                                <p id="email-text">erl.trangiav2@gmail.com</p>
+                            </div>
+                            <button class="meta-copy-btn" onclick="copyText('erl.trangiav2@gmail.com', 'Email copied!')" title="Copy Email">
+                                <i class="fa-regular fa-copy"></i>
+                            </button>
+                        </div>
+                        <div class="meta-item">
+                            <div class="meta-icon"><i class="fa-solid fa-phone"></i></div>
+                            <div class="meta-content">
+                                <h4>Phone</h4>
+                                <p id="phone-text">+63 924 496 8766</p>
+                            </div>
+                            <button class="meta-copy-btn" onclick="copyText('+63 924 496 8766', 'Phone number copied!')" title="Copy Phone">
+                                <i class="fa-regular fa-copy"></i>
+                            </button>
+                        </div>
+                        <div class="meta-item">
+                            <div class="meta-icon"><i class="fa-solid fa-location-dot"></i></div>
+                            <div class="meta-content">
+                                <h4>Location</h4>
+                                <p>Cebu, Philippines 6001</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="about-extra">
+                <div class="extra-card glass-card reveal">
+                    <h3><i class="fa-solid fa-graduation-cap"></i> Education</h3>
+                    <div class="edu-timeline-item">
+                        <div class="edu-year">2022 - 2026</div>
+                        <div class="edu-title">Bachelor of Science in Information Technology</div>
+                        <div class="edu-school">Benedicto College</div>
+                    </div>
+                </div>
+
+                <div class="extra-card glass-card reveal">
+                    <h3><i class="fa-solid fa-trophy"></i> Achievements</h3>
+                    <div class="achievement-item">
+                        <div class="achievement-icon"><i class="fa-solid fa-award"></i></div>
+                        <div class="achievement-details-wrapper">
+                            <div class="achievement-title">National Certificate II in Computer System Servicing</div>
+                            <div class="achievement-date">Issued on June 07, 2022</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills">
+            <div class="section-header reveal">
+                <span class="section-subtitle">Expertise</span>
+                <h2 class="section-title">Skills & Competencies</h2>
+            </div>
+
+            <div class="skills-container">
+                <!-- Technical & Data Skills -->
+                <div class="skills-category glass-card reveal">
+                    <h3><i class="fa-solid fa-code"></i> Technical & Data Skills</h3>
+                    <div class="skills-grid">
+                        <div class="skill-card">
+                            <div class="skill-info">
+                                <span class="skill-name">Database Management</span>
+                                <span class="skill-tag">MySQL</span>
+                            </div>
+                            <div class="skill-bar-wrapper">
+                                <div class="skill-bar-progress" data-width="90%"></div>
+                            </div>
+                            <div class="skill-details">Managing database schemas, querying, and optimizing tracking logic.</div>
+                        </div>
+
+                        <div class="skill-card">
+                            <div class="skill-info">
+                                <span class="skill-name">Back-End Tools</span>
+                                <span class="skill-tag">Node.js / TypeScript</span>
+                            </div>
+                            <div class="skill-bar-wrapper">
+                                <div class="skill-bar-progress" data-width="80%"></div>
+                            </div>
+                            <div class="skill-details">Building server-side logic and structured services.</div>
+                        </div>
+
+                        <div class="skill-card">
+                            <div class="skill-info">
+                                <span class="skill-name">Programming Languages</span>
+                                <span class="skill-tag">JavaScript / C# / C++ / C</span>
+                            </div>
+                            <div class="skill-bar-wrapper">
+                                <div class="skill-bar-progress" data-width="85%"></div>
+                            </div>
+                            <div class="skill-details">Fluent in JavaScript, HTML, C#, C++, and C for core programming solutions.</div>
+                        </div>
+
+                        <div class="skill-card">
+                            <div class="skill-info">
+                                <span class="skill-name">Analytical Skills</span>
+                                <span class="skill-tag">Data Analysis</span>
+                            </div>
+                            <div class="skill-bar-wrapper">
+                                <div class="skill-bar-progress" data-width="85%"></div>
+                            </div>
+                            <div class="skill-details">Data Analysis, Detailed Report Preparation, Project Planning, Progress Tracking.</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- IT Support & Operations -->
+                <div class="skills-category glass-card reveal">
+                    <h3><i class="fa-solid fa-gears"></i> IT Support & Operations</h3>
+                    <div class="skills-grid">
+                        <div class="skill-card">
+                            <div class="skill-info">
+                                <span class="skill-name">System Maintenance</span>
+                                <span class="skill-tag">Diagnostics & Fault Isolation</span>
+                            </div>
+                            <div class="skill-bar-wrapper">
+                                <div class="skill-bar-progress" data-width="85%"></div>
+                            </div>
+                            <div class="skill-details">Hardware Diagnostics, Troubleshooting, and System Fault Isolation.</div>
+                        </div>
+
+                        <div class="skill-card">
+                            <div class="skill-info">
+                                <span class="skill-name">Network & Software</span>
+                                <span class="skill-tag">Setup & Basics</span>
+                            </div>
+                            <div class="skill-bar-wrapper">
+                                <div class="skill-bar-progress" data-width="80%"></div>
+                            </div>
+                            <div class="skill-details">Software Installation and Setup, Networking Basics, and configuration updates.</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience">
+            <div class="section-header reveal">
+                <span class="section-subtitle">My Journey</span>
+                <h2 class="section-title">Work Experience</h2>
+            </div>
+
+            <div class="experience-timeline">
+                <div class="experience-item reveal">
+                    <div class="experience-dot"></div>
+                    <div class="experience-content">
+                        <div class="experience-header">
+                            <div class="experience-role">
+                                <h3>Technician</h3>
+                                <div class="experience-company">Techshack</div>
+                            </div>
+                            <span class="experience-date">Jan 2024 - Present</span>
+                        </div>
+                        <ul class="experience-details">
+                            <li>Perform data-driven hardware diagnostics, system maintenance, and precise fault isolation to ensure continuous operational uptime.</li>
+                            <li>Leverage troubleshooting and analytical skills to isolate root causes of software and hardware issues, minimizing system deployment bottlenecks.</li>
+                            <li>Maintain system functionality through structured software installation, configuration updates, and baseline data verification.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section (With Separate Tabs) -->
+        <section id="projects">
+            <div class="section-header reveal">
+                <span class="section-subtitle">Showcase</span>
+                <h2 class="section-title">Featured Projects</h2>
+            </div>
+
+            <!-- Tabs Navigation -->
+            <div class="projects-tabs reveal">
+                <button class="tab-btn active" onclick="switchTab(event, 'academic')">Academic Projects</button>
+                <button class="tab-btn" onclick="switchTab(event, 'other')">Other Projects</button>
+            </div>
+
+            <!-- Projects Tab Contents -->
+            <div class="projects-content">
+                <!-- Academic Projects Tab -->
+                <div id="academic" class="tab-content reveal">
+                    <div class="project-showcase-card">
+                        <div class="project-badge-container">
+                            <span class="project-tag">Benedicto College</span>
+                            <span class="project-tag role-tag"><i class="fa-solid fa-user-gear"></i> Project Manager</span>
+                        </div>
+                        <h3 class="project-title">Automated Grading System for Senior High School Department</h3>
+                        <div class="project-institution"> Benedicto College</div>
+                        <p class="project-desc">
+                            A comprehensive software solution engineered to modernize, digitize, and streamline grade computing, report preparation, and tracking processes. The system optimizes the Senior High School department's administrative workflows, ensuring accuracy and policy compliance.
+                        </p>
+                        <div class="project-highlights-wrapper">
+                            <h4 class="project-highlights-title">Key Responsibilities & Highlights:</h4>
+                            <ul class="project-highlights">
+                                <li><strong>Project Leadership:</strong> Spearheaded system planning, timeline scheduling, and milestone tracking to align development with school regulations.</li>
+                                <li><strong>Process Automation:</strong> Converted manually computed grading structures into database tracking logic, minimizing human computation errors.</li>
+                                <li><strong>Cross-functional Coordination:</strong> Collaborated with department heads and developers to prepare reports, refine database schema, and test system functionality.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Other Projects Tab (Placeholder to showcase tab functionality) -->
+                <div id="other" class="tab-content reveal" style="display: none;">
+                    <div class="glass-card" style="text-align: center; padding: 4rem 2rem;">
+                        <i class="fa-solid fa-code-fork" style="font-size: 3rem; color: var(--accent-cyan); margin-bottom: 1.5rem;"></i>
+                        <h3>Upcoming Projects</h3>
+                        <p style="margin-top: 1rem; color: var(--text-secondary);">
+                            New database automation and IT infrastructure projects are currently in the planning phase. Check back soon for updates!
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact">
+            <div class="section-header reveal">
+                <span class="section-subtitle">Get In Touch</span>
+                <h2 class="section-title">Contact</h2>
+            </div>
+
+            <div class="contact-container">
+                <div class="contact-card glass-card reveal">
+                    <h3>Let's Collaborate</h3>
+                    <p>
+                        Have a project in mind, need database troubleshooting, or looking for an IT Specialist? Send me a message and I'll get back to you as soon as possible.
+                    </p>
+                    <div class="contact-methods">
+                        <a href="mailto:erl.trangiav2@gmail.com" class="contact-method-item">
+                            <div class="icon"><i class="fa-solid fa-envelope"></i></div>
+                            <div class="contact-method-content">
+                                <h4>Email Me</h4>
+                                <p>erl.trangiav2@gmail.com</p>
+                            </div>
+                        </a>
+                        <a href="tel:+639244968766" class="contact-method-item">
+                            <div class="icon"><i class="fa-solid fa-phone"></i></div>
+                            <div class="contact-method-content">
+                                <h4>Call Me</h4>
+                                <p>+63 924 496 8766</p>
+                            </div>
+                        </a>
+                        <div class="contact-method-item">
+                            <div class="icon"><i class="fa-solid fa-location-dot"></i></div>
+                            <div class="contact-method-content">
+                                <h4>Location</h4>
+                                <p>Cebu, Philippines</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-card glass-card reveal">
+                    <form class="contact-form" id="contact-form" onsubmit="handleFormSubmit(event)">
+                        <div class="form-group">
+                            <label for="form-name">Full Name</label>
+                            <input type="text" id="form-name" class="form-control" placeholder="John Doe" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="form-email">Email Address</label>
+                            <input type="email" id="form-email" class="form-control" placeholder="john@example.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="form-subject">Subject</label>
+                            <input type="text" id="form-subject" class="form-control" placeholder="Project Inquiry" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="form-message">Message</label>
+                            <textarea id="form-message" class="form-control" placeholder="Tell me about your project or inquiry..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary form-submit-btn">
+                            Send Message <i class="fa-solid fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer Section -->
+    <footer>
+        <div class="footer-content">
+            <a href="#home" class="footer-logo">
+                <span>Erl</span>Christian.
+            </a>
+            <div class="footer-copyright">
+                &copy; 2026 Erl Christian Trangia. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Copy Notification Toast -->
+    <div id="toast" class="copy-toast">
+        <i class="fa-solid fa-circle-check"></i>
+        <span id="toast-message">Copied to clipboard!</span>
+    </div>
+
+    <!-- Interactivity Script -->
+    <script src="script.js"></script>
+</body>
+</html>
